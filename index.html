@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<title>林瑋揚 Josh Lin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="林瑋揚 Josh Lin 的數位名片 — 白陽山慈善基金會經理、平溪龍安社區專案經理。Facebook、Instagram、電話、Email。" />
+<meta name="theme-color" content="#0F0A0A" />
+<!-- Social share preview (FB / LINE) -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="林瑋揚 Josh Lin" />
+<meta property="og:description" content="數位名片 · Digital Namecard — Facebook / Instagram / 電話 / Email" />
+<meta property="og:locale" content="zh_TW" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F0A0A'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23C81E1E' stroke-width='3'/%3E%3Ctext x='50' y='50' font-family='serif' font-size='40' fill='%23F1E9DE' text-anchor='middle' dominant-baseline='central'%3E%E7%91%8B%3C/text%3E%3C/svg%3E" />
+<style>
+  /* ─ Committed dark identity: a premium name-card look, painted explicitly ─ */
+  :root {
+    --ground: #0F0A0A;      /* near-black, warm */
+    --surface: #1C1512;     /* tappable row */
+    --surface-hi: #241A16;  /* row hover/active */
+    --line: #34261F;        /* hairline, warm */
+    --ink: #F1E9DE;         /* warm white text */
+    --ink-soft: #B7ABA0;    /* secondary */
+    --ink-mute: #7C7168;    /* captions */
+    --accent: #C81E1E;      /* 朱紅 — the single accent */
+    --accent-soft: #E86A5B; /* accent for on-dark icons */
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(120% 80% at 50% -10%, rgba(200,30,30,0.16), transparent 55%),
+      radial-gradient(100% 60% at 50% 120%, rgba(0,0,0,0.6), transparent 60%),
+      var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: clamp(28px, 7vw, 56px) 20px 44px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card { animation: none; }
+  }
+
+  /* ─ Monogram ─ */
+  .mono {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--accent);
+    background: radial-gradient(120% 120% at 50% 25%, rgba(200,30,30,0.18), transparent 70%);
+    box-shadow: 0 0 0 6px rgba(200,30,30,0.06), 0 14px 40px rgba(0,0,0,0.5);
+    margin-bottom: 26px;
+  }
+  .mono span {
+    font-family: "Songti TC", "Noto Serif TC", "Source Han Serif TC", serif;
+    font-size: 48px;
+    line-height: 1;
+    color: var(--ink);
+    transform: translateY(1px);
+  }
+
+  /* ─ Names ─ */
+  .name-cn {
+    font-family: "Songti TC", "Noto Serif TC", "Source Han Serif TC", serif;
+    font-weight: 600;
+    font-size: clamp(46px, 15vw, 60px);
+    letter-spacing: 0.14em;
+    margin: 0 0 0 0.14em; /* offset the trailing letter-spacing to keep it centred */
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+  .name-en {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.42em;
+    text-indent: 0.42em;
+    color: var(--accent-soft);
+    text-transform: uppercase;
+  }
+
+  .rule {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin: 22px 0 24px;
+  }
+
+  /* ─ Titles ─ */
+  .titles {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    text-align: center;
+    margin-bottom: 34px;
+    padding: 0;
+    margin-top: 0;
+  }
+  .titles li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .titles .cn {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    letter-spacing: 0.02em;
+  }
+  .titles .org { color: var(--ink); }
+  .titles .role {
+    color: var(--accent-soft);
+    font-size: 12.5px;
+    letter-spacing: 0.08em;
+  }
+  .titles .role::before { content: "·"; margin: 0 6px; color: var(--ink-mute); }
+  .titles .en {
+    font-size: 11px;
+    color: var(--ink-mute);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  /* ─ Action buttons ─ */
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .link:hover { background: var(--surface-hi); border-color: #4a352b; }
+  .link:active { transform: scale(0.985); background: var(--surface-hi); }
+  .link:focus-visible { outline: 2px solid var(--accent-soft); outline-offset: 2px; }
+
+  .link .ic {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    color: var(--accent-soft);
+  }
+  .link .txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .link .txt b {
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+  }
+  .link .txt small {
+    font-size: 12px;
+    color: var(--ink-mute);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .link .arw {
+    margin-left: auto;
+    color: var(--ink-mute);
+    flex: 0 0 auto;
+    transition: transform 0.18s ease, color 0.18s ease;
+  }
+  .link:hover .arw { transform: translateX(3px); color: var(--accent-soft); }
+
+  footer {
+    margin-top: 30px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="mono"><span>瑋</span></div>
+
+  <h1 class="name-cn">林瑋揚</h1>
+  <div class="name-en">Josh&nbsp;Lin</div>
+
+  <div class="rule" aria-hidden="true"></div>
+
+  <ul class="titles">
+    <li>
+      <span class="cn"><span class="org">白陽山慈善基金會</span><span class="role">經理</span></span>
+      <span class="en">Baiyangshan Charity Foundation · Manager</span>
+    </li>
+    <li>
+      <span class="cn"><span class="org">平溪區龍安社區發展協會</span><span class="role">專案經理</span></span>
+      <span class="en">Long'an Community Dev. Assoc., Pingxi · Project Manager</span>
+    </li>
+    <li>
+      <span class="cn"><span class="org">嘻哈平溪</span><span class="role">團隊成員</span></span>
+      <span class="en">Hip-Hop Pingxi · Team Member</span>
+    </li>
+  </ul>
+
+  <nav class="links">
+    <a class="link" href="https://www.facebook.com/lin.wei.yang.140537" target="_blank" rel="noopener">
+      <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.78-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg>
+      <span class="txt"><b>Facebook</b><small>lin.wei.yang</small></span>
+      <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+
+    <a class="link" href="https://www.instagram.com/joshlinmoments/" target="_blank" rel="noopener">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
+      <span class="txt"><b>Instagram</b><small>@joshlinmoments</small></span>
+      <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+
+    <a class="link" href="tel:+886983598761">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="txt"><b>手機 Mobile</b><small>0983-598-761</small></span>
+      <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+
+    <a class="link" href="mailto:youthbody78@gmail.com">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg>
+      <span class="txt"><b>信箱 Email</b><small>youthbody78@gmail.com</small></span>
+      <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+  </nav>
+
+  <footer>Namecard · 林瑋揚 Josh</footer>
+</main>
+</body>
+</html>
